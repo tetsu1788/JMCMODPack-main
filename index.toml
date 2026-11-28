@@ -78,11 +78,6 @@ hash = "88396b3f04853c2cab8b7932757a3020aa8b1d266e7ee69a2b208908d3a44ada"
 metafile = true
 
 [[files]]
-file = "mods/infinite-night-vision.pw.toml"
-hash = "1e3f6e2f9eade41c4dc146ca7e51964352bfba33e55ad12841debfffe2e1e89e"
-metafile = true
-
-[[files]]
 file = "mods/japaniture.pw.toml"
 hash = "a173316756436b0776f5f2d1390afc8c5864bf5495d8744aecb8bccf251c0da3"
 metafile = true
