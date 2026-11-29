@@ -5,6 +5,10 @@ file = "mods/Japanish-1.20.1-0.8.1.jar"
 hash = "7305bd181100cd122de243c4ddac34f0b36c43092f7a1e6ef2fa8555eff9af74"
 
 [[files]]
+file = "mods/MTR-Super-customEV-forge-1.0b+1.20.1.jar"
+hash = "508e7547f4e5e33945f1a19141dcb7a50628133916c960f793b9fc00dd3fde44"
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "4e81241ba2da06f425efc5e09fb6b38470125c1581c39e1310c5843a0b96ec76"
 metafile = true
