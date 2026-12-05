@@ -300,7 +300,7 @@ metafile = true
 
 [[files]]
 file = "mods/wablock.pw.toml"
-hash = "2f86cb04f761c1b805a9ad704dfa0fd299634be71a21af35557ec00b64ca3bf8"
+hash = "0e0dfdb83ba8974bb85065ac0e39f965487f1f046350859ac0e0ed306bb788dd"
 metafile = true
 
 [[files]]
