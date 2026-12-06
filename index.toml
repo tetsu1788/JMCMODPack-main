@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/Hyperlink-1201.2.4.jar"
+hash = "78ba875924b9d028ddfcdaaa9c40784b9d361058dac23e17611aaf45606ff600"
+
+[[files]]
 file = "mods/Japanish-1.20.1-0.8.1.jar"
 hash = "7305bd181100cd122de243c4ddac34f0b36c43092f7a1e6ef2fa8555eff9af74"
 
