@@ -336,6 +336,10 @@ file = "resourcepacks/DEWON-N700_&_Kamome-4.0-MTR4.zip"
 hash = "b391e24e931b9cca185995b6fadf912ed64b59e8e7d48009f7905f168a5581ac"
 
 [[files]]
+file = "resourcepacks/DEWON-Shinkansen-Infra-1.7.zip"
+hash = "8eaa4ad72c4202acf096adf1b756cdf7a1c3c5c9024071e6304fc7dbb387f70d"
+
+[[files]]
 file = "resourcepacks/Hankyu_9000_Series_V1.1.1.zip"
 hash = "aee332bf7e045dcccc392fe34c84289ead1f8db440290a3775e82ebbe1b19ca8"
 
@@ -366,6 +370,10 @@ hash = "9bcf7d07f4d8e7b9a1d53d892f289199d19bb637552a1c992da15edd2e6ed61f"
 [[files]]
 file = "resourcepacks/Japanese_PIDS v2.0.1.zip"
 hash = "b63ffae204aa1160ec746d0b769c78bb56f66a550cccc549d693db68ddda66dd"
+
+[[files]]
+file = "resourcepacks/Japanese_PIDS v2.0.3.zip"
+hash = "4759a648c5763d74656fe239151c47fd320c64a56624f3363715311a3af2f861"
 
 [[files]]
 file = "resourcepacks/Keikyu_N1000_Series_v1.2.zip"
