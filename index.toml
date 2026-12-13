@@ -352,6 +352,10 @@ file = "resourcepacks/IVR - Japan Sign Pack v.1.1.0.zip"
 hash = "ff14012dbbae950d70c7df7a51f1bf505ddb95095748db6d268997e9bc2c3c76"
 
 [[files]]
+file = "resourcepacks/JRW-207-1000_MTR4.zip"
+hash = "788620c7aa5f9666c66f021a4d3c02a3fc5d44a4681b02e9791903085937ebe4"
+
+[[files]]
 file = "resourcepacks/JR_East_E217_Series_v1.8.zip"
 hash = "2c14d350c00051e30d4598e272b81c91bab280c31751d65847a813ae792fd6ea"
 
