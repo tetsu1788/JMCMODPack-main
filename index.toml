@@ -269,6 +269,10 @@ hash = "8b001d223c2458eed8970eb699974cb73d93b75c6ceee62b5f61be85913b98ac"
 metafile = true
 
 [[files]]
+file = "mods/sound-physics-remastered-forge-1.20.1-1.5.1.jar"
+hash = "1d7a0d4cdbdee61532dd23ddbc2833292e945d8ec2d20f3271af86b02b0fc108"
+
+[[files]]
 file = "mods/station-decoration.pw.toml"
 hash = "676dc3018ac63863750f37fe9422587c0f9a3cd6feb4ac960f6966cf99d3841c"
 metafile = true
