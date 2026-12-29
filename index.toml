@@ -1,10 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/Craf-Turismo-alpha-1.0.1.jar"
-hash = "847c916a1923da5a271e728411f99c909fc0024325c312819cd1e9fbc697d6db"
-
-[[files]]
 file = "mods/Hyperlink-1201.2.4.jar"
 hash = "78ba875924b9d028ddfcdaaa9c40784b9d361058dac23e17611aaf45606ff600"
 
@@ -33,10 +29,6 @@ hash = "415b2a4c5fa470271462ba89c88a83e7d7bfd263ac40dd0f7d87a31ebc282525"
 file = "mods/clicksigns.pw.toml"
 hash = "7536f762b7108949fbc50d438d98e1fc65d85be9e4790d793a7311b95fa0b887"
 metafile = true
-
-[[files]]
-file = "mods/ctsonnet-forge-1.20.1-0.1.2.jar"
-hash = "9de708ae80a1041bfe022df2060d3811ab54066490db49e27435ce604a11f04a"
 
 [[files]]
 file = "mods/discord-chat-connect.pw.toml"
@@ -116,10 +108,6 @@ metafile = true
 file = "mods/kaminari-motor-works.pw.toml"
 hash = "965cfd1af10110a4835d796ddc6002aae9c4b8b6f59be655f3d6c161230885a3"
 metafile = true
-
-[[files]]
-file = "mods/kurumamod-forge-1.20.1-2.4.0.jar"
-hash = "fa4928c3dd650954feda795d141ff498ff24da17afa24f43176bb159cf2e87a2"
 
 [[files]]
 file = "mods/macaws-bridges.pw.toml"
