@@ -233,6 +233,10 @@ hash = "5ef885f9912ff6aa73db254b63a3cd22520f06261bc3c38e7c92f449806a9044"
 metafile = true
 
 [[files]]
+file = "mods/packetfixer-3.3.2-1.18-1.20.4-merged.jar"
+hash = "12f96ecb8e61e0b3d3f0ca5701f479904904501dd251aa7bb60205afdf6bc2ce"
+
+[[files]]
 file = "mods/phone-mc-device.pw.toml"
 hash = "52d52b6b948d130f6b2dd2091a705e78ad8017fe324fb8de9eaba7f468304a14"
 metafile = true
